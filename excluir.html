@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Excluir Aluno</title>
+</head>
+<body>
+
+    <h1>Excluir Aluno</h1>
+
+    <form action="excluir.php" method="POST">
+        <label for="id">ID do aluno:</label><br>
+        <input type="number" id="id" name="id" min="1" required>
+        <br><br>
+
+        <button type="submit" onclick="return confirm('Tem certeza que deseja excluir este aluno?')">
+            Excluir
+        </button>
+    </form>
+
+    <br>
+    <a href="index.html">Voltar ao menu</a>
+
+</body>
+</html>

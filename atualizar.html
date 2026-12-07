@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Atualizar E-mail do Aluno</title>
+</head>
+<body>
+
+    <h1>Atualizar E-mail do Aluno</h1>
+
+    <form action="atualizar.php" method="POST">
+        <label for="id">ID do aluno:</label><br>
+        <input type="number" id="id" name="id" min="1" required>
+        <br><br>
+
+        <label for="email">Novo e-mail:</label><br>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <button type="submit">Atualizar</button>
+    </form>
+
+    <br>
+    <a href="index.html">Voltar ao menu</a>
+
+</body>
+</html>
